@@ -1,5 +1,5 @@
 {
-    "id": 150070715,
+    "id": 149387104,
     "name": "1mathias0 challenge",
     "author": "bailixgmd",
     "creators": ["bailixgmd"],
@@ -9,13 +9,13 @@
     "password": "46290",
     "records": [
         {
-            "user": "Sample_Victor_1",
+            "user": :"bailixgmd",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 360
         },
         {
-            "user": "Sample_Victor_2",
+            "user": "gmdwillux",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 120
